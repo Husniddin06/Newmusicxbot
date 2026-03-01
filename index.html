@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VKMUSICX BOT</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Orbitron',sans-serif;
+}
+
+body{
+background:#000;
+color:white;
+overflow-x:hidden;
+}
+
+body::before{
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+background:radial-gradient(circle at center,#111 0%,#000 70%);
+z-index:-1;
+}
+
+header{
+text-align:center;
+padding:60px 20px;
+}
+
+h1{
+font-size:50px;
+color:#00f0ff;
+text-shadow:0 0 15px #00f0ff,0 0 40px #00f0ff;
+}
+
+p.subtitle{
+margin-top:15px;
+color:#aaa;
+font-size:18px;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 40px;
+border-radius:30px;
+text-decoration:none;
+font-size:18px;
+transition:0.3s;
+}
+
+.open-btn{
+background:#00f0ff;
+color:black;
+box-shadow:0 0 20px #00f0ff;
+}
+
+.open-btn:hover{
+background:#00c3cc;
+transform:scale(1.05);
+}
+
+.section{
+padding:60px 20px;
+text-align:center;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:#111;
+border:1px solid #00f0ff;
+border-radius:20px;
+padding:30px;
+width:280px;
+box-shadow:0 0 20px rgba(0,240,255,0.5);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 40px #00f0ff;
+}
+
+.price{
+font-size:32px;
+margin:20px 0;
+color:#00f0ff;
+}
+
+.buy-btn{
+padding:12px 30px;
+border:none;
+border-radius:25px;
+cursor:pointer;
+font-size:16px;
+background:#00f0ff;
+color:black;
+transition:0.3s;
+}
+
+.buy-btn:hover{
+background:white;
+}
+
+footer{
+text-align:center;
+padding:30px;
+color:#555;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>VKMUSICX BOT</h1>
+<p class="subtitle">Музыка нового уровня. 8D • Bass Boost • Без ограничений</p>
+<a href="https://t.me/VkMuzicXbot" target="_blank" class="btn open-btn">
+Открыть бота
+</a>
+</header>
+
+<section class="section">
+<h2>Тарифы</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>PRO</h3>
+<div class="price">299 ₽</div>
+<p>✔ 8D версии<br>
+✔ Bass Boost<br>
+✔ Быстрая загрузка</p>
+<button class="buy-btn" onclick="buyPlan('PRO')">
+Купить
+</button>
+</div>
+
+<div class="card">
+<h3>PREMIUM</h3>
+<div class="price">499 ₽</div>
+<p>✔ Всё из PRO<br>
+✔ Без ограничений<br>
+✔ Приоритетная обработка</p>
+<button class="buy-btn" onclick="buyPlan('PREMIUM')">
+Купить
+</button>
+</div>
+
+</div>
+</section>
+
+<footer>
+© 2026 VKMUSICX
+</footer>
+
+<script>
+
+const SBER_LINK = "https://www.sberbank.ru/ru/choise_bank?requisiteNumber=79990402614&bankCode=100000000111";
+
+function buyPlan(plan){
+window.open(SBER_LINK + "&comment=" + plan, "_blank");
+}
+
+</script>
+
+</body>
+</html>
